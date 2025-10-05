@@ -1,0 +1,11 @@
+print('Dostingni ismini kiriting 1:')
+friend_name_1 = input()
+print('Dostingni ismini kiriting 2:')
+friend_name_2 = input()
+print('Dostingni ismini kiriting 3:')
+friend_name_3 = input()
+print('Dostingni ismini kiriting 4:')
+friend_name_4 = input()
+
+print('Dostlarimni ismlari:')
+print(friend_name_1 + ' ' + friend_name_2 + ' ' + friend_name_3 + ' ' + friend_name_4)
